@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "algoritmosOrdenamiento/1.0.0": {
+        "runtime": {
+          "algoritmosOrdenamiento.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "algoritmosOrdenamiento/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
